@@ -1,23 +1,23 @@
 {
   "created_by": "trader-entry",
-  "symbol": "AUROPHARMA.NS",
+  "symbol": "BSE.NS",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-11-18",
+  "date": "2026-12-01",
   "status": "triggered",
-  "time": "11:05 AM",
-  "bar_start": "11:00",
-  "bar_index": 21,
-  "price": 1804.8,
-  "level": 1802.6,
+  "time": "9:35 AM",
+  "bar_start": "09:30",
+  "bar_index": 3,
+  "price": 4137.0,
+  "level": 4084.0,
   "interval": "5m",
   "opening_range": {
-    "high": 1802.6,
-    "low": 1792.1,
+    "high": 4084.0,
+    "low": 4016.1,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-11-18T05:46:10Z",
-  "checked_at_ist": "2026-11-18T11:16:10+05:30",
-  "reason": "the 11:00 bar closed above the range high"
+  "checked_at": "2026-12-01T04:08:18Z",
+  "checked_at_ist": "2026-12-01T09:38:18+05:30",
+  "reason": "the 9:30 bar closed above the range high"
 }

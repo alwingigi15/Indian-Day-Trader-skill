@@ -24,6 +24,31 @@
       "label": "flat by",
       "mis": true,
       "date": "2026-11-18"
+    },
+    {
+      "id": "mcx.ns-plan-stop",
+      "symbol": "MCX.NS",
+      "type": "stop",
+      "price": 3978.6,
+      "note": "plan stop: opening-range midpoint",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "mcx.ns-plan-target",
+      "symbol": "MCX.NS",
+      "type": "target",
+      "price": 4078.5,
+      "note": "plan target: 2R (two times the risk)",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "mcx.ns-flat-by",
+      "symbol": "MCX.NS",
+      "type": "time",
+      "at": "15:10",
+      "label": "flat by",
+      "mis": true,
+      "date": "2026-11-30"
     }
   ]
 }

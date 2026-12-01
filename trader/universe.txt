@@ -142,7 +142,6 @@ DLF.NS|DLF Ltd.
 DMART.NS|Avenue Supermarts Ltd.
 DOMS.NS|DOMS Industries Ltd.
 DRREDDY.NS|Dr. Reddy's Laboratories Ltd.
-DUMMYHEG.NS|Dummy HEG Ltd.
 ECLERX.NS|eClerx Services Ltd.
 EICHERMOT.NS|Eicher Motors Ltd.
 EIDPARRY.NS|E.I.D. Parry (India) Ltd.

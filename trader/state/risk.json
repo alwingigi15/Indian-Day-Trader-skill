@@ -1,32 +1,32 @@
 {
-  "date": "2026-11-18",
-  "now_ist": "2026-11-18 11:53",
+  "date": "2026-11-30",
+  "now_ist": "2026-11-30 11:47",
   "currency": "INR",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "AUROPHARMA.NS",
+      "symbol": "MCX.NS",
       "side": "buy",
       "kind": "entry",
       "product": "MIS",
-      "amount": "10 shares",
-      "value_inr": 18048.0,
-      "entry_ref": 1804.8,
+      "amount": "4 shares",
+      "value_inr": 16047.6,
+      "entry_ref": 4011.9,
       "entry_ref_from": "plan",
-      "stop": 1797.3,
-      "target": 1819.8,
-      "risk_per_share": 7.5,
-      "charges_inr": 19.13,
-      "max_loss": 94.13,
+      "stop": 3978.6,
+      "target": 4078.5,
+      "risk_per_share": 33.3,
+      "charges_inr": 16.97,
+      "max_loss": 150.17,
       "reward_risk": 2.0,
-      "fingerprint": "b16217ce27348534",
+      "fingerprint": "93709a71eb6f7c85",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 1804.80 (the plan's entry), stop 1797.30, target 1819.80: risk 7.50 a share",
-        "max loss ₹94.13 incl. ₹19.13 charges (limit ₹1,000), reward:risk 2.00 (min 2)",
+        "entry 4011.90 (the plan's entry), stop 3978.60, target 4078.50: risk 33.30 a share",
+        "max loss ₹150.17 incl. ₹16.97 charges (limit ₹1,000), reward:risk 2.00 (min 2)",
         "today before this: 0 of 3 trades, ₹0 of ₹3,000 daily loss"
       ]
     }
@@ -34,12 +34,13 @@
   "pass": 1,
   "block": 0,
   "warnings": [],
-  "cash_after": 6952.0,
+  "cash_after": 8952.4,
   "today": {
     "orders_placed": 0,
     "entries_placed": 0,
     "loss_at_risk": 0.0
   },
-  "checked_at": "2026-11-18T06:23:52Z",
+  "prices_as_of": "2026-11-18T06:34:01Z",
+  "checked_at": "2026-11-30T06:17:22Z",
   "orders_file": "trader/orders.json"
 }
